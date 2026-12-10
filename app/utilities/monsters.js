@@ -98,6 +98,26 @@ const monsters = [
     {
         name: "Biting-Cold Wayob Manifestation",
         icon: "CryoWayob.png"
+    },
+    {
+        name: "Eremite Stone Enchanter",
+        icon: "EremiteStoneEnchanter.png"
+    },
+    {
+        name: "Eremite Desert Clearwater",
+        icon: "EremiteDesertClearwater.png"
+    },
+    {
+        name: "Eremite Scorching Loremaster",
+        icon: "EremiteScorchingLoremaster.png"
+    },
+    {
+        name: "Eremite Daythunder",
+        icon: "EremiteDaythunder.png"
+    },
+    {
+        name: "Wavebinder",
+        icon: "Wavebinder.png"
     }
 ]
 export default monsters;

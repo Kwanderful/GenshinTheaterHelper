@@ -14,8 +14,8 @@ const theaters = [
     {
         month: "January",
         elements: ["Electro", "Cryo", "Anemo"],
-        opening_cast: ["Yae Miko", "Sandrone", "Yumemizuki Mizuki", "Beidou", "Noelle", "Jahoda"],
-        special_invites: ["Thoma", "Durin", "Xilonen", "Aino"],
+        opening_cast: ["Yae Miko", "Beidou", "Sandrone", "Charlotte", "Yumemizuki Mizuki", "Jahoda"],
+        special_invites: ["Nicole", "Durin", "Xilonen", "Aino"],
         act_3_boss: "Jadebloom Terrorshroom",
         act_6_boss: "Chimeric Winged Lion",
         act_8_boss: "Wavebinder",

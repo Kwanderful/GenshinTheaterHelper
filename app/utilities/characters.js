@@ -37,6 +37,12 @@ const characters = [
         icon: "Amber.png"
     },
     {
+        name: "Anastasya",
+        rarity: 5,
+        element: "Cryo",
+        icon: "Anastasya.png"
+    },
+    {
         name: "Arlecchino",
         rarity: 5,
         element: "Pyro",
@@ -149,6 +155,12 @@ const characters = [
         rarity: 4,
         element: "Hydro",
         icon: "Dahlia.png"
+    },
+    {
+        name: "Danica",
+        rarity: 5,
+        element: "Electro",
+        icon: "Danica.png"
     },
     {
         name: "Dehya",

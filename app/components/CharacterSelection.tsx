@@ -32,7 +32,7 @@ export default function CharacterSelection ({ savedCharacters, setSavedCharacter
         <button
         key={character.name}
         onClick={() => selectCharacter(character.name)}
-        className="group flex flex-col p-2 transition duration-200 hover:-translate-y-0.5 max-w-[150px] cursor-pointer" > 
+        className="group flex flex-col p-2 transition duration-50 hover:-translate-y-0.5 max-w-[150px] cursor-pointer" > 
             <CharacterCard characterName={character.name} isSelected={savedCharacters.includes(character.name)}/>
         </button>
     ))

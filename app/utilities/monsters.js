@@ -118,6 +118,18 @@ const monsters = [
     {
         name: "Wavebinder",
         icon: "Wavebinder.png"
+    },
+    {
+        name: "Emperor of Fire and Iron",
+        icon: "Emperor.png"
+    },
+    {
+        name: "Primo Geovishap (Pyro)",
+        icon: "PrimoGeovishap.png"
+    },
+    {
+        name: "Battle-Hardened Elite Treasure Hoarder",
+        icon: "Grandma.png"
     }
 ]
 export default monsters;

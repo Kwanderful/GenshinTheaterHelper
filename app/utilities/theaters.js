@@ -22,6 +22,19 @@ const theaters = [
         act_10_boss: "Perpetual Mechanical Array",
         arcana_challenge_1: ["Eremite Stone Enchanter", "Eremite Desert Clearwater", "Eremite Scorching Loremaster", "Eremite Daythunder"],
         arcana_challenge_2: ["Ruin Grader", "Ruin Guard", "Ruin Drake: Skywatch", "Ruin Drake: Earthguard"]
+    },
+    {
+        month: "February",
+        elements: ["Hydro", "Cryo", "Geo"],
+        opening_cast: ["Columbina", "Dahlia", "Skirk", "Rosaria", "Zibai", "Illuga"],
+        special_invites: ["Hu Tao", "Xiao", "Danica", "Alyosha"],
+        act_3_boss: "Churldric",
+        act_6_boss: "Emperor of Fire and Iron",
+        act_8_boss: "Radiant Moonfly",
+        act_10_boss: "Primo Geovishap (Pyro)",
+        arcana_challenge_1: ["Consecrated Fanged Beast", "Consecrated Scorpion", "Consecrated Horned Crocodile", "Consecrated Red Vulture"],
+        arcana_challenge_2: ["Battle-Hardened Elite Treasure Hoarder"]
+
     }
 ]
 export default theaters;

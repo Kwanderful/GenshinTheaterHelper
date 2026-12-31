@@ -32,13 +32,13 @@ export default function CharacterSelection ({ savedCharacters, setSavedCharacter
         <button
         key={character.name}
         onClick={() => selectCharacter(character.name)}
-        className="group flex flex-col p-2 transition duration-50 hover:-translate-y-0.5 max-w-[150px] cursor-pointer" > 
+        className="group flex flex-col p-2 transition duration-30 hover:scale-105 max-w-[150px] cursor-pointer" > 
             <CharacterCard characterName={character.name} isSelected={savedCharacters.includes(character.name)}/>
         </button>
     ))
 
     const ElementSelection = elements.map((element) => 
-        <button key={element} className="transition duration-200 hover:-translate-y-0.5 max-w-[150px] cursor-pointer" 
+        <button key={element} className="transition duration-50 hover:-translate-y-0.5 max-w-[150px] cursor-pointer" 
         onClick={() => selectElement(element)}>
             <Image src={`/imgs/element/${element}.png`} alt={element} width={34} height={34}
             className={`inline-block ml-1 -mb-1 ${element === currentElement ? 'saturate-100' : 'saturate-0'}`} />
